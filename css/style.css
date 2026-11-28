@@ -1,0 +1,472 @@
+/*o reset eu nao lemnbro se foi comentado em sala mas pra esse trabalho eu fui atras de atalhos */
+* { margin: 0; padding: 0; box-sizing: border-box; }  /*p tirar os espacos em branco*/
+body{ 
+  font-family: Arial, Helvetica, sans-serif; 
+  color: #243b7d;
+}
+img{ 
+  max-width: 100%; 
+  display: block;
+}
+
+/*cabeçalho*/
+.cabecalho{ 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center;
+  flex-wrap: wrap; 
+  gap: 15px; 
+  background: #fff; 
+  padding: 15px 25px;
+}
+.logo img{
+ height: 45px;
+}
+
+.menu{ 
+  display: flex; 
+  gap: 20px;
+}
+
+.menu a{
+  color: #243b7d;
+  font-weight: bold;
+}
+
+.menu a:hover{
+ color: #ff5a00;
+}
+.busca{
+  display: flex; 
+  border: 3px solid #243b7d;}
+.busca img{
+  width: 35px; 
+  height: 35px; 
+  object-fit: cover;
+}
+.busca input{ border: none; 
+padding: 5px 10px; 
+width: 200px;}
+/*banner*/
+.banner{
+  width: 100%;
+  height: 300px;
+}
+.banner img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/*sobre*/
+.sobre{
+  background: #14213f; 
+  padding: 40px 50px;
+}
+.sobre h1{ 
+  color: #fff; 
+  text-align: center; 
+  margin-bottom: 40px; 
+  font-size: 40px;
+}
+.sobre-card{ 
+  background: #fff; 
+  border-radius: 40px; 
+  padding: 40px; 
+}
+.sobre-topo{ 
+  display: flex; 
+  gap: 30px; 
+  align-items: flex-start; 
+  flex-wrap: wrap; 
+  margin-bottom: 20px; 
+}
+.sobre-topo p{ 
+  /* ALTERADO: flex: 1 divide a linha igualmente com a imagem */
+  flex: 1;
+  min-width: 250px; 
+  font-size: 20px; 
+  line-height: 1.4; 
+}
+
+.sobre-topo img{ 
+  /* ALTERADO: flex: 1 e object-fit: cover (sem deformar) */
+  flex: 1;
+  object-fit: cover;
+  min-width: 250px; 
+  height: 300px;  
+  border-radius: 40px;
+}
+
+.sobre-card p{
+  font-size: 20px; 
+  line-height: 1.4;
+}
+
+/*atividades*/
+.atividades{ 
+  background: #14213f; 
+  padding: 40px 50px;
+}
+.cards{ 
+  display: flex; 
+  flex-wrap: wrap; 
+  justify-content: center; 
+  gap: 40px;
+}
+.card{
+  width: 230px; 
+  background: #fff; 
+  border-radius: 40px;  
+  text-align: center; 
+  padding-bottom: 20px;
+}
+.card img{ 
+  width: 100%; 
+  height: 190px; 
+  object-fit: cover; 
+}
+.card h3{ 
+  margin: 15px 0 8px;
+}
+.botao{ 
+  display: inline-block; 
+  background: #243b7d; 
+  color: #fff; 
+  padding: 6px 14px;
+  border-radius: 20px; 
+  font-weight: bold; 
+}
+.botao{ background: #fcd04b; 
+color: #243b7d;
+}
+
+/*galeria*/
+.galeria{ 
+  background: #14213f; 
+  padding: 40px 50px;
+}
+.fotos{ 
+  display: flex; 
+  flex-wrap: wrap; 
+  justify-content: center; 
+  gap: 40px; 
+}
+.foto{ 
+  width: 30%; 
+  min-width: 220px; 
+  background: #fff; 
+}
+.foto img{ 
+  width: 100%; 
+  height: 125px; 
+  object-fit: cover;
+}
+.foto p{ 
+  padding: 8px; 
+  font-size: 14px; 
+  color: #000;
+}
+
+/*home ensino*/
+.ensino{ 
+  background: #243b7d; 
+  padding: 40px 50px; 
+}
+.ensino h2{ 
+  color: #fff; 
+  text-align: center; 
+  margin-bottom: 25px; 
+  font-size: 28px; 
+}
+
+.niveis { 
+  display: flex; 
+  justify-content: center; 
+  flex-wrap: wrap; 
+  gap: 60px; 
+  margin-bottom: 40px; 
+}
+.nivel { 
+  text-align: center; 
+  color: #fff; 
+  font-weight: bold; 
+}
+.nivel img { 
+  width: 135px; 
+  height: 135px; 
+  border-radius: 50%; 
+  object-fit: cover;
+  background: #fcd04b; 
+  margin: 10px;
+}
+.educar{ 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 40px; 
+  align-items: center; 
+  background: #fff;
+  border-radius: 30px; 
+  padding: 40px; 
+}
+.educar-img {  
+  flex: 1;      /*aq o flex 1 divide a linha com o texto*/
+  min-width: 220px; 
+}
+.educar-img img { 
+  width: 100%; 
+  height: auto; /*proporçao da imagem*/ 
+  object-fit: cover; 
+  border-radius: 40px;
+}
+.educar-texto { 
+  flex: 1;        /*aqui divide a linha q tem imsgem*/
+  min-width: 250px; 
+}
+.educar-texto h2 { 
+  color: #243b7d; 
+  text-align: left; 
+  font-size: 36px; 
+  margin-bottom: 15px; 
+}
+.educar-texto p { 
+  font-size: 20px;  
+}
+
+
+/*contato*/
+.contato{ 
+  background: #14213f; 
+  padding: 40px 50px;
+}
+.contato h1{ 
+  text-align: center; 
+  color: #fff; 
+  font-size: 40px; 
+  margin-bottom: 40px; 
+}
+.contato-area{ 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 30px; 
+}
+.form-bloco{ 
+  flex: 1; 
+  min-width: 300px; 
+  background: #243b7d; 
+  border-radius: 40px; 
+  padding: 35px; 
+}
+.form-bloco h2, .info h2{ 
+  color: #fcd04b; 
+}
+.form-bloco form{ 
+  display: flex; 
+  flex-direction: column; 
+  gap: 15px; 
+  margin-top: 20px; 
+}
+.form-bloco label{ 
+  color: #fff; 
+  font-weight: bold; 
+}
+.form-bloco input, .form-bloco select, .form-bloco textarea{ 
+  padding: 12px 15px; 
+  border-radius: 25px; 
+  font-size: 16px; 
+}
+.form-bloco textarea{ 
+  height: 150px; 
+
+}
+.form-bloco button{
+  align-self: center; 
+  background: #fcd04b; 
+  color: #243b7d; 
+  border-radius: 25px; 
+  padding: 10px 25px; 
+  font-weight: bold; 
+  font-size: 16px; 
+}
+
+.contato-lado{ 
+  flex: 1; 
+  min-width: 300px; 
+  display: flex; 
+  flex-direction: column; 
+  gap: 25px;
+}
+
+.info{ 
+  background: #243b7d; 
+  border-radius: 40px; 
+  padding: 35px; 
+  text-align: center; 
+  color: #fff; 
+  font-weight: bold;
+}
+
+.info h2{
+  margin: 10px 0;
+}
+
+.info p{ 
+  margin-bottom: 25px;
+}
+
+.contato-lado img{ 
+  width: 100%; 
+  height: 300px; 
+  object-fit: cover; 
+  border-radius: 40px;
+}
+
+/*rodape*/
+.rodape{ 
+  display: flex; 
+  justify-content: space-around; 
+  flex-wrap: wrap; 
+  gap: 25px;
+  background: #243b7d; 
+  padding: 25px;
+}
+
+.rodape-bloco{ 
+  background: #fff; 
+  border-radius: 30px; 
+  padding: 25px; 
+  color: #243b7d; 
+  line-height: 1.6; 
+}
+
+.rodape-bloco{ 
+  width: 275px;
+}
+
+.rodape-bloco h3{ 
+  color: #243b7d; 
+  margin-bottom: 10px;
+}
+
+.rodape-bloco img{ 
+  height: 35px; 
+  margin-bottom: 10px;}
+
+
+/*media queries aq*/
+
+/*espaco pra os textos fluidos*/
+.sobre h1, .contato h1{ 
+  font-size: clamp(1.75rem, 5vw, 2.5rem); 
+}
+.educar-texto h2{ 
+  font-size: clamp(1.5rem, 4vw, 2.25rem); 
+}
+
+img{ height: auto; }  /*imagens com altura fixa igual nos cards*/
+
+/*tablet*/
+@media (max-width: 900px){
+  .sobre, .atividades, .galeria, .ensino, .contato{
+    padding: 40px 30px;
+  }
+  .banner{ height: 220px; }
+
+  /*cards*/
+  .card{ 
+    width: calc(50% - 20px); 
+  }
+  .foto{ 
+    width: calc(50% - 20px); 
+  }
+}
+
+/*celular*/
+@media (max-width: 600px){
+
+
+
+  /*cabecalho*/
+  .cabecalho{
+    flex-direction: column;
+    padding: 15px;
+  }
+  .menu{
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .busca{ width: 100%; }
+
+  .busca input{ flex: 1; width: auto; min-width: 0; }
+
+  .banner{ height: 160px; }
+
+  /*pra deixar o espaco entre os cards menor*/
+  .sobre, .atividades, .galeria, .ensino, .contato{
+    padding: 30px 20px;
+  }
+
+  
+  .card, .foto{ /*uma foto por linha*/
+    width: 100%; 
+  }
+  .foto img{ 
+    height: 180px; 
+  }
+
+  .sobre-card{ 
+    padding: 20px; 
+    border-radius: 25px; /*imagem embaixo do texto */
+  }
+  .sobre-topo{ 
+    flex-direction: column; 
+  }
+  .sobre-topo p, .sobre-topo img{ 
+    flex: none; 
+    width: 100%; 
+    min-width: 0; 
+  }
+  .sobre-topo img{ 
+    height: 200px; 
+    border-radius: 25px; 
+  }
+
+  .niveis{ gap: 30px; }/*destaques mais próximos + imagem do home*/
+  .educar{ flex-direction: column; padding: 20px; gap: 25px; }
+  .educar-img, .educar-texto{ flex: none; width: 100%; min-width: 0; }
+  .educar-img img{ border-radius: 25px; }
+
+          /*fonte dos textos*/
+  .sobre-topo p, .sobre-card p, .educar-texto p{ font-size: 18px; }
+
+  /* coluna de formulario e informacoes*/
+  .contato-area{ 
+    flex-direction: column; 
+  }
+  .form-bloco, .contato-lado{ 
+    flex: none; 
+    width: 100%; 
+    min-width: 0; 
+  }
+  .form-bloco{ 
+    padding: 25px 20px; 
+    border-radius: 30px; 
+  }
+  .info{ 
+    padding: 25px 20px; 
+    border-radius: 30px; 
+  }
+  .contato-lado img{ 
+    height: 200px; 
+    border-radius: 30px; 
+  }
+
+  /*os blocos na largura toda do rodape*/
+  .rodape{ 
+    padding: 20px; 
+  }
+  .rodape-bloco{ 
+    width: 100%; 
+  }}
